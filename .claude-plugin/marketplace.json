@@ -5,13 +5,13 @@
     "email": "support@seorankfixer.com"
   },
   "metadata": {
-    "description": "SEO Rank Fixer for Claude: your Google Search Console data and ranked SEO fixes, inside Claude Code."
+    "description": "SEO Rank Fixer for Claude: your Google and Bing data, ranked SEO, AEO and GEO fixes and AI visibility, inside Claude Code."
   },
   "plugins": [
     {
       "name": "seo-rank-fixer",
       "source": "./plugins/seo-rank-fixer",
-      "description": "Connects Claude to SEO Rank Fixer: Search Console performance, the fixes worth the most clicks, page scans, and AI-written fixes you can apply to your site's code.",
+      "description": "Connects Claude to SEO Rank Fixer for Google, Bing and AI assistants (SEO, AEO and GEO): performance, the fixes worth the most clicks, site audits, page scans, content, backlinks and AI visibility, and AI-written fixes you can apply to your site's code.",
       "category": "marketing",
       "keywords": ["seo", "google-search-console", "content", "marketing", "aeo", "geo"]
     }
