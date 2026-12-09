@@ -148,7 +148,7 @@ Your client will open a browser window to sign in. Step-by-step guides for each 
 | `write_fix` | AI-written title and meta description options, content refresh briefs, answer blocks and plans for competing pages. Uses AI credits | Pro and up |
 | `fix_results` | Every fix marked done, with its Google clicks and position in the 4 weeks before and after it went live | Free |
 | `seo_experiments` | Your SEO experiments (test pages against control pages), each result in plain words with a likely range | Starter and up |
-| `migration_compare` | What a domain move, URL change or redesign did: clicks before and after, the pages that lost most, old URLs still showing | Pro and up |
+| `migration_compare` | What a domain move, URL change or redesign did: clicks before and after, the pages that lost most, old URLs still showing | Paid plans |
 
 **Content**
 
