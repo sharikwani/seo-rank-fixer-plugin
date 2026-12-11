@@ -7,7 +7,7 @@ description: Use when the user asks about their website on Google, Bing or AI as
 
 SEO Rank Fixer finds what holds a website back on Google, Bing and AI assistants (SEO, AEO and GEO). It ranks each fix by the clicks it could win, writes the fix, and then measures whether it worked.
 
-SEO Rank Fixer reads the user's Google Search Console data and ranks SEO fixes by the extra clicks each could win. Its tools are on the `seo-rank-fixer` MCP server. If they are missing or say the user is signed out, tell the user to run `/mcp`, pick **seo-rank-fixer** and sign in with their SEO Rank Fixer account (free at https://seorankfixer.com).
+Its tools are on the `seo-rank-fixer` MCP server. If they are missing or say the user is signed out, tell the user to open the MCP servers list in Claude, pick **seo-rank-fixer** and sign in with their SEO Rank Fixer account (an account is free).
 
 ## Start here
 

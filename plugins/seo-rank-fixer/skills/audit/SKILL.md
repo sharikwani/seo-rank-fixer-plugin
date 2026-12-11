@@ -1,12 +1,12 @@
 ---
 name: audit
 description: Full SEO, AEO and GEO review of one of the user's sites for Google, Bing and AI assistants, with the fixes ranked by the clicks they could win. Use when the user asks for an SEO audit, a site audit, a technical check, a review or a health check of their site.
-argument-hint: "[site, e.g. example.com]"
+argument-hint: "[site]"
 ---
 
 # SEO audit
 
-Audit the site the user named in `$ARGUMENTS` (or ask which one if they have several and named none).
+Audit the site the user named (or ask which one if they have several and named none).
 
 1. Call `list_sites` and match the site by domain. If it is not there, call `add_site` with the domain (no Google account needed), then `scan_page` on its home page, and tell the user the full site audit is ready a few minutes later.
 2. Call `site_audit` for the health score and the problems most worth fixing first. It reads the latest crawl and never starts one.

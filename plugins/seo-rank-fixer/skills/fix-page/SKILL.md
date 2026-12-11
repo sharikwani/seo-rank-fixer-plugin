@@ -6,7 +6,7 @@ argument-hint: "<page URL>"
 
 # Fix a page
 
-The page is `$ARGUMENTS`. If it is empty, ask for the URL.
+The page is the one the user named. If they named none, ask for its address.
 
 1. Call `scan_page` with the URL. Note the score and each finding.
 2. Call `list_sites`. If the page belongs to one of the user's sites:

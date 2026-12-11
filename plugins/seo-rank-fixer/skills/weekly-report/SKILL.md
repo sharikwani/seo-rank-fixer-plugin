@@ -20,7 +20,7 @@ description: A short "what changed on Google, Bing and AI assistants this week a
 
 Write one short block per site:
 
-- **example.com:** clicks for the period and the change against the period before, impressions and the change, average position and how many places it moved.
+- **Site name:** clicks for the period and the change against the period before, impressions and the change, average position and how many places it moved.
 - Say these are Google's numbers.
 - **What moved:** the main ranking, link, content or AI-assistant change, if any.
 - **Fix this week:** the single fix worth the most clicks, with its estimated extra clicks a month (an estimate) and its first step.
