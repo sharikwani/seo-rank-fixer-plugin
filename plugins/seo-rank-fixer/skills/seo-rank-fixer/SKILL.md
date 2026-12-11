@@ -5,7 +5,9 @@ description: Use when the user asks about their website on Google, Bing or AI as
 
 # SEO Rank Fixer
 
-SEO Rank Fixer finds what holds a website back on Google, Bing and AI assistants (SEO, AEO and GEO). It ranks each fix by the clicks it could win, writes the fix, and then measures whether it worked. Its tools come from the `seo-rank-fixer` MCP server. If the tools are missing or say the user is signed out: in Claude Code, run `/mcp`, pick **seo-rank-fixer** and sign in; in Claude.ai, add the connector `https://seorankfixer.com/api/mcp` under Settings, Connectors. An account is free at https://seorankfixer.com.
+SEO Rank Fixer finds what holds a website back on Google, Bing and AI assistants (SEO, AEO and GEO). It ranks each fix by the clicks it could win, writes the fix, and then measures whether it worked.
+
+SEO Rank Fixer reads the user's Google Search Console data and ranks SEO fixes by the extra clicks each could win. Its tools are on the `seo-rank-fixer` MCP server. If they are missing or say the user is signed out, tell the user to run `/mcp`, pick **seo-rank-fixer** and sign in with their SEO Rank Fixer account (free at https://seorankfixer.com).
 
 ## Start here
 

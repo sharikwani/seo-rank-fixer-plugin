@@ -1,12 +1,12 @@
 ---
 name: backlinks
 description: Review and grow the backlinks of one of the user's sites for Google and Bing: links gained and lost, spammy links, where competitors get links the site lacks, brand mentions without a link, and trusted places to get listed. Use when the user asks about backlinks, link building, lost links, spam links, directories or brand mentions.
-argument-hint: "[site, e.g. example.com]"
+argument-hint: "[site]"
 ---
 
 # Backlinks
 
-The site is `$ARGUMENTS`. If the user has several sites and named none, ask which one.
+The site is the site the user named. If the user has several sites and named none, ask which one.
 
 1. Call `list_sites` and match the site. If it is not there, call `add_site` with the domain (no Google account needed).
 2. Pick the tools for the question:

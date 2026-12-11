@@ -1,7 +1,7 @@
 {
   "name": "seo-rank-fixer",
   "displayName": "SEO Rank Fixer",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Connects Claude to SEO Rank Fixer for Google, Bing and AI assistants (SEO, AEO and GEO): performance, the fixes worth the most clicks, site audits, page scans, content, backlinks and AI visibility, and AI-written fixes you can apply to your site's code.",
   "author": {
     "name": "SEO Rank Fixer",
