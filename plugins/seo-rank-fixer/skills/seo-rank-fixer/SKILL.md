@@ -1,6 +1,6 @@
 ---
 name: seo-rank-fixer
-description: Use when the user asks about their website on Google, Bing or AI assistants (SEO, AEO and GEO), such as rankings, clicks, traffic drops, what to fix first, site audits, indexing, keywords, content to write, competitors, backlinks, Google Maps rankings, product listings, or whether ChatGPT and other AI assistants mention the business. Uses the SEO Rank Fixer tools to answer from the user's own data.
+description: Use when the user asks about their website on Google, Bing or AI assistants (SEO, AEO and GEO), such as rankings, clicks, traffic drops, what to fix first, site audits, indexing, keywords, content to write, competitors, backlinks, Google Maps rankings, product listings, or whether ChatGPT and other AI assistants mention the business. Also use when they say it in everyday words, without SEO terms: their website gets few visitors or no customers from Google, their business does not show up when people search, a competitor shows up above them, they want more calls, bookings or sales from their site, or they ask how to get found online. Uses the SEO Rank Fixer tools to answer from the user's own data.
 ---
 
 # SEO Rank Fixer
