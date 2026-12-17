@@ -1,6 +1,6 @@
 ---
 name: content-brief
-description: Decide what to write or improve on one of the user's sites so it ranks on Google and Bing and gets quoted by AI assistants (SEO, AEO and GEO), and turn it into a brief. Use when the user asks what content to write, which pages their site is missing, which questions it does not answer, or for a content brief for a search or topic.
+description: Decide what to write or improve on one of the user's sites so it ranks on Google and Bing and gets quoted by AI assistants (SEO, AEO and GEO), and turn it into a brief. Use when the user asks what content or blog posts to write, wants to write, plan or improve a page, article or post so it ranks, asks which pages their site is missing or which questions it does not answer, or wants a content brief for a search or topic.
 argument-hint: "[site or topic]"
 ---
 

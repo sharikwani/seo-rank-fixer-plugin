@@ -1,6 +1,6 @@
 ---
 name: fix-page
-description: Check one page for SEO, AEO and GEO problems on Google, Bing and AI assistants and fix them, applying the changes to the site's code when it is open in this session. Use when the user asks to fix, improve or optimize a specific page or URL.
+description: Check one page or blog post for SEO, AEO and GEO problems on Google, Bing and AI assistants and fix them, applying the changes to the site's code when it is open in this session. Use when the user asks to check, fix, improve, optimize or rewrite a specific page, post or URL, or its title, meta description, headings or schema, so it ranks or gets cited.
 argument-hint: "<page URL>"
 ---
 
